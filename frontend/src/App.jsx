@@ -20,7 +20,7 @@ function App() {
         .filter((item) => item.length > 0);
 
       const res = await axios.post(
-        "http://localhost:3000/bfhl",
+        "https://bfhl-chitkara-aec1.onrender.com",
         { data }
       );
 
